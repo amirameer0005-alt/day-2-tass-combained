@@ -1,0 +1,185 @@
+*margin {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body {
+    background-color: #982121;
+    min-height: 100vh;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    /* gap: 10px; */
+    clip-path: polygon(100% 0, 100% 87%, 85% 100%, 0 100%, 0 0);
+
+
+}
+
+img {
+    height: 100px;
+}
+
+.content {
+    display: flex;
+    padding: 10px;
+}
+
+.content h1 {
+    font-size: 67px;
+    font-weight: 1000;
+    font-family: sans-serif;
+    color: white;
+    margin-top: 160px;
+    margin-bottom: 10px;
+}
+
+.content h3 {
+    font-family: sans-serif;
+    font-weight: 1000;
+}
+
+.content p {
+
+    margin-top: -8px;
+    font-family: sans-serif;
+
+
+}
+
+.awards h2 {
+    font-size: 20px;
+    font-weight: 1000;
+    font-family: sans-serif;
+    margin-left: 147px;
+}
+
+.forms .forms1 {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-left: 147px;
+
+
+
+
+}
+
+.forms input[type="text"] {
+    height: 40px;
+    width: 306px;
+    border: 2px solid white;
+    background-color: #982121;
+    color: white;
+    padding-left: 0px;
+}
+
+.forms input::placeholder {
+    color: white;
+    padding-left: 20px;
+}
+
+.award-item {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-left: 147px;
+    margin-top: 20px;
+}
+
+
+
+.checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    /* ----- */
+    justify-content: space-between;
+    width: 306px;
+}
+
+.checkbox-row label {
+    flex: 1;
+    margin-left: 10px;
+}
+
+.input [type="checkbox"] {
+    height: 20px;
+    width: 60px;
+}
+
+textarea {
+    /* display: flex;
+    flex-direction: column; */
+    width: 298px;
+    height: 40px;
+    background: #982121;
+    border: 2px solid white;
+    color: white;
+    padding: 10px;
+    resize: none;
+}
+
+
+
+.button button {
+    color: #151313;
+    height: 48px;
+    font-size: 17px;
+    font-family: sans-serif;
+    padding: 16px 27px;
+    margin-top: 52px;
+    margin-left: 147px;
+    border: none;
+    border-radius: 4px;
+}
+
+
+.awards p {
+    font-size: 10px;
+    color: white;
+    margin-left: 142px;
+
+}
+
+.award-item textarea::placeholder {
+    color: white !important;
+    opacity: 1;
+}
+
+.check {
+    display: flex;
+    flex-direction: column;
+    margin-left: -44px;
+    gap: 71px;
+    margin-top: 326px;
+
+
+}
+
+.check2 {
+
+    margin-left: -26px;
+
+}
+
+.content :nth-child(5) {
+
+
+    font-family: sans-serif;
+    font-size: 22px;
+    font-weight: 800;
+    margin-top: 23px;
+}
+
+.mini-btn {
+    width: 14px;
+    height: 14px;
+    background: #fff;
+    border: 1px solid #ccc;
+    padding: 0;
+    cursor: pointer;
+    margin: 0;
+    padding: 0;
+}
